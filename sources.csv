@@ -1,0 +1,26 @@
+source_id,scheme_name,document_type,title,url,last_updated,issuer
+1,General,FAQ,AMFI Mutual Fund FAQ,https://www.amfiindia.com/investor-corner/knowledge-center/faq.html,2024-01-01,AMFI
+2,General,Regulation,SEBI Mutual Fund Regulations,https://www.sebi.gov.in/legal/regulations/jun-2020/securities-and-exchange-board-of-india-mutual-funds-regulations-1996-last-amended-on-june-05-2020-_46656.html,2024-01-01,SEBI
+3,General,FAQ,SEBI Investor FAQ,https://www.sebi.gov.in/investor-corner/content/faq-on-mutual-funds.html,2024-01-01,SEBI
+4,SBI Bluechip Fund,Factsheet,SBI Bluechip Fund Factsheet,https://www.sbimf.com/en-us/schemes/equity-schemes/sbi-blue-chip-fund,2024-01-01,SBI MF
+5,SBI Bluechip Fund,SID,SBI Bluechip Fund Scheme Information Document,https://www.sbimf.com/Uploads/Pdf/SID/SBI-BlueChip-Fund_SID.pdf,2024-01-01,SBI MF
+6,SBI Bluechip Fund,KIM,SBI Bluechip Fund Key Information Memorandum,https://www.sbimf.com/Uploads/Pdf/Kim/sbibluechipkim.pdf,2024-01-01,SBI MF
+7,SBI Flexicap Fund,Factsheet,SBI Flexicap Fund Factsheet,https://www.sbimf.com/en-us/schemes/equity-schemes/sbi-flexicap-fund,2024-01-01,SBI MF
+8,SBI Flexicap Fund,SID,SBI Flexicap Fund Scheme Information Document,https://www.sbimf.com/Uploads/Pdf/SID/SBI-Flexicap-Fund-SID.pdf,2024-01-01,SBI MF
+9,SBI Flexicap Fund,KIM,SBI Flexicap Fund Key Information Memorandum,https://www.sbimf.com/Uploads/Pdf/Kim/sbiflexicapkim.pdf,2024-01-01,SBI MF
+10,SBI Long Term Equity Fund,Factsheet,SBI Long Term Equity Fund (ELSS) Factsheet,https://www.sbimf.com/en-us/schemes/equity-schemes/sbi-long-term-equity-fund,2024-01-01,SBI MF
+11,SBI Long Term Equity Fund,SID,SBI Long Term Equity Fund SID,https://www.sbimf.com/Uploads/Pdf/SID/SBI-Long-Term-Equity-Fund-SID.pdf,2024-01-01,SBI MF
+12,SBI Long Term Equity Fund,KIM,SBI Long Term Equity Fund KIM,https://www.sbimf.com/Uploads/Pdf/Kim/sbiltef-kim.pdf,2024-01-01,SBI MF
+13,SBI Small Cap Fund,Factsheet,SBI Small Cap Fund Factsheet,https://www.sbimf.com/en-us/schemes/equity-schemes/sbi-small-cap-fund,2024-01-01,SBI MF
+14,SBI Small Cap Fund,SID,SBI Small Cap Fund SID,https://www.sbimf.com/Uploads/Pdf/SID/SBI-Small-Cap-Fund-SID.pdf,2024-01-01,SBI MF
+15,SBI Small Cap Fund,KIM,SBI Small Cap Fund KIM,https://www.sbimf.com/Uploads/Pdf/Kim/sbismallcapkim.pdf,2024-01-01,SBI MF
+16,SBI Magnum Midcap Fund,Factsheet,SBI Magnum Midcap Fund Factsheet,https://www.sbimf.com/en-us/schemes/equity-schemes/sbi-magnum-midcap-fund,2024-01-01,SBI MF
+17,SBI Magnum Midcap Fund,SID,SBI Magnum Midcap Fund SID,https://www.sbimf.com/Uploads/Pdf/SID/SBI-Magnum-Midcap-Fund-SID.pdf,2024-01-01,SBI MF
+18,SBI Magnum Midcap Fund,KIM,SBI Magnum Midcap Fund KIM,https://www.sbimf.com/Uploads/Pdf/Kim/sbimagnummidcapkim.pdf,2024-01-01,SBI MF
+19,General,Statement Guide,SBI MF Statement Download Guide,https://www.sbimf.com/en-us/investor-service/statement,2024-01-01,SBI MF
+20,General,Capital Gains,SBI MF Capital Gains Statement Guide,https://www.sbimf.com/en-us/investor-service/capital-gain-statement,2024-01-01,SBI MF
+21,General,Riskometer,SEBI Riskometer Guidelines,https://www.sebi.gov.in/legal/circulars/oct-2020/product-labeling-in-mutual-funds_47134.html,2024-01-01,SEBI
+22,General,Tax,AMFI Tax Reckoner,https://www.amfiindia.com/investor-corner/knowledge-center/tax-reckoner.html,2024-01-01,AMFI
+23,General,Glossary,AMFI Mutual Fund Glossary,https://www.amfiindia.com/investor-corner/knowledge-center/mf-glossary.html,2024-01-01,AMFI
+24,SBI Bluechip Fund,Riskometer,SBI Bluechip Fund Riskometer,https://www.sbimf.com/en-us/schemes/equity-schemes/sbi-blue-chip-fund#riskometer,2024-01-01,SBI MF
+25,SBI Flexicap Fund,Riskometer,SBI Flexicap Fund Riskometer,https://www.sbimf.com/en-us/schemes/equity-schemes/sbi-flexicap-fund#riskometer,2024-01-01,SBI MF

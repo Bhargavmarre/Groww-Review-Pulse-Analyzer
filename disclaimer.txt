@@ -1,0 +1,47 @@
+DISCLAIMER
+==========
+
+This Mutual Fund FAQ Assistant is designed for informational purposes only.
+
+1. FACTUAL INFORMATION ONLY
+   This assistant provides factual information retrieved exclusively from official 
+   mutual fund documents published by SBI Mutual Fund, AMFI (Association of Mutual 
+   Funds in India), and SEBI (Securities and Exchange Board of India).
+
+2. NO INVESTMENT ADVICE
+   The information provided by this assistant does NOT constitute investment advice, 
+   financial guidance, portfolio recommendations, or any form of financial planning. 
+   Nothing in this application should be construed as a recommendation to buy, sell, 
+   or hold any mutual fund units or any other financial instrument.
+
+3. NO RETURN GUARANTEES
+   Mutual fund investments are subject to market risks. Past performance does not 
+   guarantee future results. This assistant does not predict, forecast, or compare 
+   returns of any mutual fund scheme.
+
+4. REGULATORY COMPLIANCE
+   All information is sourced from publicly available official documents. Users should 
+   verify current information directly with SBI Mutual Fund, AMFI, or SEBI before 
+   making any financial decisions.
+
+5. PERSONAL INFORMATION
+   This assistant does not collect, store, or process any personally identifiable 
+   information (PII) including PAN, Aadhaar, account numbers, phone numbers, email 
+   addresses, or OTPs. Do not share such information.
+
+6. LIMITATIONS
+   - Information may not reflect the most recent updates to scheme documents.
+   - Always refer to the latest official Scheme Information Document (SID), 
+     Key Information Memorandum (KIM), and factsheets for current details.
+   - This tool is not a substitute for professional financial advice.
+
+7. CONSULT A PROFESSIONAL
+   Please consult a SEBI-registered investment advisor or financial planner before 
+   making any investment decisions.
+
+For official information, visit:
+- SBI Mutual Fund: https://www.sbimf.com
+- AMFI India: https://www.amfiindia.com
+- SEBI: https://www.sebi.gov.in
+
+Last updated: June 2025

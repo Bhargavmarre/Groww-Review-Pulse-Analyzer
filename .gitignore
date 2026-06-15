@@ -1,0 +1,47 @@
+# .gitignore for Mutual Fund FAQ Assistant
+# ==========================================
+
+# ── Secrets & credentials ─────────────────────────────────────────────────────
+.env
+.streamlit/secrets.toml
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── FAISS index (large binary files, rebuilt at startup) ──────────────────────
+data/faiss_index.bin
+data/chunks.pkl
+
+# ── Sentence Transformers model cache ─────────────────────────────────────────
+.cache/
+sentence_transformers/
+
+# ── Streamlit cache ───────────────────────────────────────────────────────────
+.streamlit/cache/
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Downloaded PDFs (optional, add if storing locally) ────────────────────────
+# data/*.pdf
